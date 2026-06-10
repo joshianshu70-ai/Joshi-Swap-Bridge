@@ -1,0 +1,16 @@
+{
+  "name": "House of Joshi Swap",
+  "short_name": "HOJ Swap",
+  "description": "The official multi-chain DEX and bridge for the House of Joshi ecosystem",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#C9A227",
+  "icons": [
+    {
+      "src": "/joshi-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

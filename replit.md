@@ -1,6 +1,6 @@
-# [Project name]
+# House of Joshi Swap
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A production-ready multi-chain DEX and cross-chain bridge for the House of Joshi community — luxury black/gold glassmorphism design with real wallet connections and live 0x API swaps.
 
 ## Run & Operate
 
@@ -8,38 +8,65 @@ _Replace the heading above with the project's name, and this line with one sente
 - `pnpm run typecheck` — full typecheck across all packages
 - `pnpm run build` — typecheck + build all packages
 - `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
-- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
+- Required env: `DATABASE_URL` — Postgres connection string (not required for swap/bridge frontend)
 
 ## Stack
 
 - pnpm workspaces, Node.js 24, TypeScript 5.9
+- Frontend: React + Vite + TailwindCSS + Framer Motion
+- Wallet: wagmi v2 + viem + @reown/appkit (WalletConnect Reown)
+- Swap: 0x Protocol API
+- Bridge: Across Protocol, cBridge, Shibarium Bridge
 - API: Express 5
 - DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
-- Build: esbuild (CJS bundle)
+- Build: Vite (static)
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/hoj-swap/` — Frontend React app (Swap, Bridge, Portfolio, all pages)
+- `artifacts/hoj-swap/src/lib/constants.ts` — API keys, fee recipient, chain configs
+- `artifacts/hoj-swap/src/lib/web3config.ts` — wagmi + Reown AppKit setup
+- `artifacts/hoj-swap/src/lib/zerox.ts` — 0x API integration
+- `artifacts/hoj-swap/src/lib/tokens.ts` — token list (HOJ tokens + major tokens)
+- `artifacts/hoj-swap/src/lib/chains.ts` — chain definitions (Shibarium custom chain)
+- `artifacts/hoj-swap/public/joshi-logo.png` — HOJ logo asset
+- `artifacts/hoj-swap/vercel.json` — Vercel deployment config with SPA rewrites
+- `lib/api-spec/openapi.yaml` — API contract
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- Pure frontend DApp — no backend required for swap/bridge functionality
+- Reown AppKit (WalletConnect v3) handles wallet modal, mobile deep links, and WalletConnect
+- 0x API v1 with `feeRecipient` + `buyTokenPercentageFee` params for 1% automatic platform fee
+- Shibarium defined as custom chain (ID 109) since not in wagmi defaults
+- vercel.json rewrites all routes to index.html for SPA routing
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+- **Swap**: Token swaps on Ethereum, Base, Shibarium, Cronos via 0x Protocol (50+ DEX sources)
+- **Bridge**: Cross-chain bridges via Across Protocol, cBridge, Shibarium Bridge
+- **Portfolio**: Wallet balances and on-chain explorer links
+- **Tokens**: All supported tokens including 7 HOJ ecosystem tokens
+- **History**: On-chain transaction history via block explorers
+- **About/FAQ/Contact**: Community pages with Discord, X, website links
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- Luxury black + royal gold glassmorphism design always
+- Cinzel font for headings, Inter for body
+- Dark mode always (no light mode toggle)
+- No emojis in code output
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- Vercel deployment: set `outputDirectory` to `dist/public` in Vercel project settings, or use the vercel.json provided
+- For custom subdomain (swap.thehouseofjoshi.com): add domain in Vercel project settings → Domains
+- Mobile wallets: use the wallet app's built-in browser OR the WalletConnect modal — the Reown AppKit handles mobile deep links automatically
+- The metadata URL in web3config.ts is set to the production domain — the dev-mode warning about URL mismatch is expected and harmless
+- 0x API: Shibarium (chain 109) routing falls back to Ethereum API endpoint — may have limited liquidity
 
 ## Pointers
 
 - See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
+- Reown Project ID: stored in `artifacts/hoj-swap/src/lib/constants.ts`
+- Fee recipient: `0x6736d2eA9807297F0e56967361B9410854B86a5f` (1% auto-collected on all swaps/bridges)

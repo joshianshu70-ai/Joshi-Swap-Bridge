@@ -1,0 +1,1 @@
+- [HOJ Swap Web3 Setup](hoj-swap-web3.md) — wagmi v2 + Reown AppKit; Shibarium is custom chain (ID 109); metadata URL mismatch warning in dev is harmless.

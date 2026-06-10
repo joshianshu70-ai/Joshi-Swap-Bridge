@@ -1,0 +1,531 @@
+HOUSE OF JOSHI SWAP
+
+Production-Ready Multi-Chain DEX + Cross-Chain Bridge
+
+Build a fully functional, production-ready decentralized exchange and bridge called House of Joshi Swap.
+
+This is NOT a UI demo, prototype, mockup, or frontend-only project.
+
+Everything must be 100% functional, connected to live blockchain infrastructure, and deployable to production.
+
+The application must support real token swaps, real bridges, real wallet interactions, and real transactions.
+
+DESIGN
+
+Create the most premium-looking Web3 application possible.
+
+Theme:
+
+Luxury Black
+
+Royal Gold
+
+Glassmorphism
+
+Elegant Typography
+
+Smooth Animations
+
+Floating Particles
+
+Golden Glow Effects
+
+Royal UI
+
+High-end NFT aesthetics
+
+The interface should feel like the Rolex of DeFi applications.
+
+Fully responsive:
+
+Desktop
+
+Mobile
+
+Tablet
+
+iPad
+
+Android
+
+iPhone
+
+Mac
+
+Dark mode by default.
+
+NAVIGATION
+
+Home
+
+Swap
+
+Bridge
+
+Portfolio
+
+Tokens
+
+History
+
+About
+
+FAQ
+
+Contact
+
+Settings
+
+WALLET CONNECTION
+
+Support:
+
+MetaMask
+
+Coinbase Wallet
+
+WalletConnect
+
+Trust Wallet
+
+Rabby
+
+Rainbow
+
+Phantom (EVM)
+
+All WalletConnect wallets
+
+Use:
+
+Reown Project ID
+
+804fd92cee82146454ccc0a3c75a55f4
+
+Automatically detect:
+
+Chain
+
+Address
+
+Balance
+
+Auto switch network.
+
+Remember previous wallet.
+
+SUPPORTED NETWORKS
+
+Ethereum
+
+Base
+
+Shibarium
+
+Cronos
+
+XRP Ledger
+
+Automatically detect network.
+
+Allow switching with one click.
+
+SWAP ENGINE
+
+Use 0x API for routing and execution.
+
+API Key:
+
+52442651-eebd-4090-9b2f-17607e1376d8
+
+Support:
+
+Best Route
+
+Multi Hop
+
+Lowest Fee Route
+
+Auto Routing
+
+Price Impact
+
+Minimum Received
+
+Slippage
+
+Gas Fee
+
+Network Fee
+
+Platform Fee
+
+Estimated Time
+
+Transaction Status
+
+Explorer Link
+
+Swap History
+
+Live Quotes
+
+Real blockchain execution.
+
+No fake transactions.
+
+BRIDGE
+
+Create a fully working bridge page.
+
+Support:
+
+Ethereum ↔ Base
+
+Ethereum ↔ Shibarium
+
+Ethereum ↔ Cronos
+
+Base ↔ Shibarium
+
+Base ↔ Cronos
+
+Cronos ↔ Ethereum
+
+Cronos ↔ Base
+
+Shibarium ↔ Cronos
+
+XRP ↔ EVM (through supported bridge providers)
+
+Display:
+
+Bridge Provider
+
+Estimated Time
+
+Progress
+
+Explorer Link
+
+Gas Cost
+
+Fee
+
+History
+
+Status
+
+Bridge Route
+
+Use production bridge providers.
+
+Bridge transactions must execute on-chain.
+
+HOUSE OF JOSHI TOKENS
+
+Support:
+
+QUEENJOSHI - base
+
+0x1f2f727f043e5f92371f853084242a3584c70aa5
+
+KINGJOSHI- base
+
+0x8a668278adb0638df48411dc9971e1ad29516483
+
+Shibarium Base
+
+0xFCa95aeb5bF44aE355806A5ad14659c940dC6BF7
+
+Shibarium ETH
+
+0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE
+
+BONE
+
+0x9813037ee2218799597d83D4a5B6F3b6778218d9
+
+TREAT
+
+0xfbd5fd3f85e9f4c5e8b40eec9f8b8ab1caaa146b
+
+18 Decimals
+
+OSCAR
+
+0xeBb66a88cEdd12bfE3a289df6DFEe377F2963F12
+
+9 Decimals
+
+Also support:
+
+ETH
+
+WETH
+
+WBTC
+
+USDC
+
+USDT
+
+DAI
+
+SHIB
+
+CRO
+
+XRP
+
+Native Assets
+
+Any ERC20
+
+Any Base Token
+
+Any Shibarium Token
+
+Any Cronos Token
+
+Custom contract import.
+
+TOKEN SEARCH
+
+Search by:
+
+Name
+
+Ticker
+
+Contract
+
+Paste Address
+
+Auto Import
+
+Token Logo
+
+Verified Badge
+
+Spam Warning
+
+Scam Warning
+
+FEES
+
+Every swap:
+
+1% platform fee.
+
+Every bridge:
+
+1% platform fee.
+
+Automatically send 1% fees to:
+
+0x6736d2eA9807297F0e56967361B9410854B86a5f
+
+Fee must happen automatically during execution.
+
+Admin can change fee later.
+
+PORTFOLIO
+
+Display:
+
+Wallet Balance
+
+Token Holdings
+
+Chain Balances
+
+Portfolio Value
+
+Transaction History
+
+Recent Swaps
+
+Recent Bridges
+
+Token Prices
+
+SETTINGS
+
+Dark Mode
+
+Language
+
+Currency
+
+Slippage
+
+Deadline
+
+Gas Settings
+
+Expert Mode
+
+Auto Network Switch
+
+Wallet Preferences
+
+SECURITY
+
+Reentrancy protection
+
+Approval checker
+
+Approval revoke page
+
+Wallet signature verification
+
+Rate limiting
+
+Spam detection
+
+Scam token detection
+
+Token verification
+
+Contract verification
+
+Anti-phishing checks
+
+Input validation
+
+RPC failover
+
+Automatic error handling
+
+Transaction simulation before execution
+
+No hardcoded private keys
+
+No exposed secrets
+
+Production security standards
+
+ABOUT PAGE
+
+Create a premium About page explaining:
+
+House of Joshi Swap is the official multi-chain decentralized exchange and bridge ecosystem for the House of Joshi community.
+
+Include:
+
+Mission
+
+Vision
+
+Royal Ecosystem
+
+Security
+
+Bridge Technology
+
+DeFi Infrastructure
+
+NFT Integration
+
+Gaming Ecosystem
+
+Creator Economy
+
+AI Products
+
+Community
+
+Future Roadmap
+
+CONTACT
+
+Website
+
+https://thehouseofjoshi.com
+
+Contact
+
+https://thehouseofjoshi.com/contact
+
+X
+
+https://x.com/thehouseofjoshi
+
+Discord
+
+https://discord.com/invite/uH9zVeAwDu
+
+TECH STACK
+
+Next.js
+
+React
+
+TypeScript
+
+TailwindCSS
+
+Framer Motion
+
+wagmi
+
+viem
+
+ethers.js
+
+WalletConnect
+
+Reown
+
+0x API
+
+Node.js
+
+Vercel Ready
+
+PWA Ready
+
+SEO Optimized
+
+Responsive
+
+Fast Loading
+
+SSR Compatible
+
+PRODUCTION REQUIREMENTS
+
+This must NOT be a demo.
+
+This must NOT contain placeholder buttons.
+
+Every button must function.
+
+Every wallet connection must work.
+
+Every swap must execute on-chain.
+
+Every bridge must execute on-chain.
+
+Every transaction must be signed by the connected wallet.
+
+Every quote must come from live APIs.
+
+Every balance must come from blockchain RPC calls.
+
+Every history page must show real user transactions.
+
+Deploy with production architecture and clean, maintainable code.
+
+No fake data.
+
+No simulated swaps.
+
+No mock transactions.
+
+No placeholder pages.
+
+No unfinished components.
+
+The final result should be a complete, deployable, enterprise-grade decentralized exchange and bridge under the House of Joshi brand.
