@@ -9,8 +9,8 @@ const TICKER_TOKENS = [
   { symbol: "XRP", name: "XRP", logo: "https://assets.coingecko.com/coins/images/44/small/xrp-symbol-white-128.png" },
   { symbol: "CRO", name: "Cronos", logo: "https://assets.coingecko.com/coins/images/7310/small/cro_token_logo.png" },
   { symbol: "USDC", name: "USD Coin", logo: "https://assets.coingecko.com/coins/images/6319/small/usdc.png" },
-  { symbol: "OSCAR", name: "Oscar", logo: "/joshi-logo.png" },
-  { symbol: "QUEENJOSHI", name: "QueenJoshi", logo: "/joshi-logo.png" },
+  { symbol: "OSCAR", name: "Oscar", logo: "" },
+  { symbol: "QUEENJOSHI", name: "QueenJoshi", logo: "" },
 ];
 
 export default function LivePriceTicker() {
@@ -25,8 +25,8 @@ export default function LivePriceTicker() {
           return (
             <div key={`${t.symbol}-${i}`} className="inline-flex items-center gap-2 flex-shrink-0">
               <img src={t.logo} alt={t.symbol} className="w-4 h-4 rounded-full" onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
-              <span className="text-xs font-semibold text-amber-100/80">{t.symbol}</span>
-              <span className="text-xs font-mono text-amber-100/90">
+              <span className="text-xs font-semibold text-white/80">{t.symbol}</span>
+              <span className="text-xs font-mono text-white/90">
                 {p?.loading ? "..." : formatPrice(p?.usd ?? 0)}
               </span>
               {!p?.loading && p?.usd_24h_change !== undefined && (
@@ -58,7 +58,7 @@ export function PriceTag({ symbol, compact = false }: PriceTagProps) {
 
   if (p.loading) {
     return (
-      <span className="inline-flex items-center gap-1 text-xs text-amber-100/30">
+      <span className="inline-flex items-center gap-1 text-xs text-white/30">
         <RefreshCw size={10} className="animate-spin" />
         Loading...
       </span>
@@ -67,7 +67,7 @@ export function PriceTag({ symbol, compact = false }: PriceTagProps) {
 
   if (compact) {
     return (
-      <span className="text-xs text-amber-100/60 font-mono">
+      <span className="text-xs text-white/60 font-mono">
         {formatPrice(p.usd)}
       </span>
     );
@@ -75,7 +75,7 @@ export function PriceTag({ symbol, compact = false }: PriceTagProps) {
 
   return (
     <div className="flex items-center gap-2">
-      <span className="text-sm font-mono font-semibold text-amber-100/90">{formatPrice(p.usd)}</span>
+      <span className="text-sm font-mono font-semibold text-white/90">{formatPrice(p.usd)}</span>
       <span className={`inline-flex items-center gap-0.5 text-xs font-medium ${pos ? "text-green-400" : "text-red-400"}`}>
         {pos ? <TrendingUp size={11} /> : <TrendingDown size={11} />}
         {formatChange(p.usd_24h_change)}

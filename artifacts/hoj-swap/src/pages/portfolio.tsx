@@ -49,14 +49,14 @@ export default function PortfolioPage() {
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
           <div className="text-center mb-8">
             <h1 className="font-royal text-3xl font-bold text-gold-gradient mb-2">Portfolio</h1>
-            <p className="text-amber-100/40 text-sm">Your on-chain balances and transaction history</p>
+            <p className="text-white/40 text-sm">Your on-chain balances and transaction history</p>
           </div>
 
           {!isConnected ? (
             <div className="glass-card rounded-2xl p-12 text-center">
               <Wallet size={48} className="text-gold/30 mx-auto mb-4" />
-              <h2 className="font-royal text-xl text-amber-100/60 mb-2">No wallet connected</h2>
-              <p className="text-amber-100/35 text-sm mb-6">Connect your wallet to view your portfolio</p>
+              <h2 className="font-royal text-xl text-white/60 mb-2">No wallet connected</h2>
+              <p className="text-white/35 text-sm mb-6">Connect your wallet to view your portfolio</p>
               <button onClick={() => open()} className="btn-gold px-8 py-3 rounded-xl font-bold font-royal">
                 Connect Wallet
               </button>
@@ -72,7 +72,7 @@ export default function PortfolioPage() {
                       href={explorerUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-1.5 text-xs text-amber-100/40 hover:text-gold transition-colors"
+                      className="flex items-center gap-1.5 text-xs text-white/40 hover:text-gold transition-colors"
                     >
                       View on Explorer <ExternalLink size={12} />
                     </a>
@@ -80,14 +80,14 @@ export default function PortfolioPage() {
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="bg-black/30 rounded-xl p-4 border border-gold/10">
-                    <div className="text-xs text-amber-100/40 mb-2 uppercase tracking-wider">Address</div>
-                    <div className="font-mono text-sm text-amber-100/80 break-all">{address}</div>
+                    <div className="text-xs text-white/40 mb-2 uppercase tracking-wider">Address</div>
+                    <div className="font-mono text-sm text-white/80 break-all">{address}</div>
                   </div>
                   <div className="bg-black/30 rounded-xl p-4 border border-gold/10">
-                    <div className="text-xs text-amber-100/40 mb-2 uppercase tracking-wider">Network</div>
+                    <div className="text-xs text-white/40 mb-2 uppercase tracking-wider">Network</div>
                     <div className="flex items-center gap-2">
                       <span className="text-xl">{CHAIN_METADATA[chainId]?.icon}</span>
-                      <span className="font-semibold text-amber-100/90">{CHAIN_METADATA[chainId]?.name}</span>
+                      <span className="font-semibold text-white/90">{CHAIN_METADATA[chainId]?.name}</span>
                     </div>
                   </div>
                 </div>
@@ -103,19 +103,19 @@ export default function PortfolioPage() {
                         <span className="font-bold text-gold text-xs">{balance.symbol}</span>
                       </div>
                       <div>
-                        <div className="font-semibold text-amber-100/90">{balance.symbol}</div>
-                        <div className="text-xs text-amber-100/40">{CHAIN_METADATA[chainId]?.name}</div>
+                        <div className="font-semibold text-white/90">{balance.symbol}</div>
+                        <div className="text-xs text-white/40">{CHAIN_METADATA[chainId]?.name}</div>
                       </div>
                     </div>
                     <div className="text-right">
-                      <div className="font-bold text-amber-100/90">{parseFloat(balance.formatted).toFixed(6)}</div>
+                      <div className="font-bold text-white/90">{parseFloat(balance.formatted).toFixed(6)}</div>
                       {nativePrice > 0 && (
                         <div className="text-xs text-gold/60">${nativeValue.toFixed(2)}</div>
                       )}
                     </div>
                   </div>
                 ) : (
-                  <div className="flex items-center justify-center py-6 text-amber-100/30 text-sm">Loading balance...</div>
+                  <div className="flex items-center justify-center py-6 text-white/30 text-sm">Loading balance...</div>
                 )}
               </div>
 
@@ -136,8 +136,8 @@ export default function PortfolioPage() {
                           )}
                         </div>
                         <div>
-                          <div className="font-semibold text-sm text-amber-100/90">{token.symbol}</div>
-                          <div className="text-xs text-amber-100/35 font-mono">
+                          <div className="font-semibold text-sm text-white/90">{token.symbol}</div>
+                          <div className="text-xs text-white/35 font-mono">
                             {token.address.slice(0, 8)}...{token.address.slice(-6)}
                           </div>
                         </div>
@@ -147,7 +147,7 @@ export default function PortfolioPage() {
                           href={`https://${chainId === 8453 ? "basescan.org" : chainId === 109 ? "shibariumscan.io" : "etherscan.io"}/token/${token.address}?a=${address}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-xs text-amber-100/30 hover:text-gold/60 transition-colors"
+                          className="text-xs text-white/30 hover:text-gold/60 transition-colors"
                         >
                           <ExternalLink size={12} />
                         </a>
@@ -155,13 +155,13 @@ export default function PortfolioPage() {
                     </div>
                   ))}
                   {TOKEN_LIST.filter((t) => t.chainId === chainId && !t.isNative).length === 0 && (
-                    <div className="text-center py-6 text-amber-100/30 text-sm">No tokens found for this network</div>
+                    <div className="text-center py-6 text-white/30 text-sm">No tokens found for this network</div>
                   )}
                 </div>
               </div>
 
               {/* Tip */}
-              <div className="flex items-center gap-3 p-4 rounded-xl bg-gold/5 border border-gold/15 text-sm text-amber-100/50">
+              <div className="flex items-center gap-3 p-4 rounded-xl bg-gold/5 border border-gold/15 text-sm text-white/50">
                 <TrendingUp size={16} className="text-gold/60 flex-shrink-0" />
                 <span>Token balances are fetched directly from the blockchain. Use your explorer link above for full transaction history.</span>
               </div>

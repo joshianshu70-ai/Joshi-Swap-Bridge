@@ -20,7 +20,7 @@ export default function Footer() {
                 <div className="text-xs text-amber-400/40 tracking-widest uppercase">Multi-Chain DEX & Bridge</div>
               </div>
             </div>
-            <p className="text-amber-100/40 text-sm leading-relaxed max-w-sm">
+            <p className="text-white/40 text-sm leading-relaxed max-w-sm">
               The official decentralized exchange and cross-chain bridge for the House of Joshi ecosystem. 
               Trade and bridge assets across Ethereum, Base, Shibarium, Cronos, and XRP Ledger.
             </p>
@@ -53,7 +53,7 @@ export default function Footer() {
               ].map(([label, href]) => (
                 <li key={href}>
                   <Link href={href}>
-                    <span className="text-sm text-amber-100/40 hover:text-amber-100/80 transition-colors cursor-pointer">{label}</span>
+                    <span className="text-sm text-white/40 hover:text-white/80 transition-colors cursor-pointer">{label}</span>
                   </Link>
                 </li>
               ))}
@@ -72,7 +72,7 @@ export default function Footer() {
               ].map(([label, href]) => (
                 <li key={href}>
                   <Link href={href}>
-                    <span className="text-sm text-amber-100/40 hover:text-amber-100/80 transition-colors cursor-pointer">{label}</span>
+                    <span className="text-sm text-white/40 hover:text-white/80 transition-colors cursor-pointer">{label}</span>
                   </Link>
                 </li>
               ))}
@@ -83,15 +83,15 @@ export default function Footer() {
         <div className="gold-divider mb-6" />
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-amber-100/25">
+          <p className="text-xs text-white/25">
             &copy; {new Date().getFullYear()} House of Joshi. All rights reserved.
           </p>
-          <p className="text-xs text-amber-100/25">
+          <p className="text-xs text-white/25">
             DeFi involves risk. Trade responsibly. Always DYOR.
           </p>
           <div className="flex items-center gap-1">
             <div className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
-            <span className="text-xs text-amber-100/30">All systems operational</span>
+            <span className="text-xs text-white/30">All systems operational</span>
           </div>
         </div>
       </div>

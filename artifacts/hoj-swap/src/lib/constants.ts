@@ -9,16 +9,16 @@ export const XRP_CHAIN_ID = 1440;
 export const HOJ_TOKENS = {
   QUEENJOSHI: {
     address: "0x1f2f727f043e5f92371f853084242a3584c70aa5",
-    symbol: "QUEENJOSHI", name: "Queen Joshi", decimals: 18, chainId: 8453, logoURI: "/joshi-logo.png",
+    symbol: "QUEENJOSHI", name: "Queen Joshi", decimals: 18, chainId: 8453, logoURI: "",
   },
   KINGJOSHI: {
     address: "0x8a668278adb0638df48411dc9971e1ad29516483",
-    symbol: "KINGJOSHI", name: "King Joshi", decimals: 18, chainId: 8453, logoURI: "/joshi-logo.png",
+    symbol: "KINGJOSHI", name: "King Joshi", decimals: 18, chainId: 8453, logoURI: "",
   },
   SHIB_BASE: {
     address: "0xFCa95aeb5bF44aE355806A5ad14659c940dC6BF7",
-    symbol: "SHIB", name: "Shiba Inu (Base)", decimals: 18, chainId: 8453,
-    logoURI: "https://assets.coingecko.com/coins/images/11939/small/shiba.png",
+    symbol: "SHIB", name: "Schismatic Shiba", decimals: 18, chainId: 8453,
+    logoURI: "/schismatic-shib.png",
   },
   SHIB_ETH: {
     address: "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
@@ -32,11 +32,11 @@ export const HOJ_TOKENS = {
   },
   TREAT: {
     address: "0xfbd5fd3f85e9f4c5e8b40eec9f8b8ab1caaa146b",
-    symbol: "TREAT", name: "TREAT", decimals: 18, chainId: 1, logoURI: "/joshi-logo.png",
+    symbol: "TREAT", name: "TREAT", decimals: 18, chainId: 1, logoURI: "",
   },
   OSCAR: {
     address: "0xeBb66a88cEdd12bfE3a289df6DFEe377F2963F12",
-    symbol: "OSCAR", name: "Oscar", decimals: 9, chainId: 8453, logoURI: "/joshi-logo.png",
+    symbol: "OSCAR", name: "Oscar", decimals: 9, chainId: 8453, logoURI: "",
   },
 };
 

@@ -28,7 +28,7 @@ export default function AboutPage() {
           <div className="text-center mb-16">
             <img src="/joshi-logo.png" alt="HOJ" className="w-20 h-20 mx-auto mb-6 object-contain" style={{ filter: "drop-shadow(0 0 20px rgba(201,162,39,0.4))" }} />
             <h1 className="font-royal text-4xl font-black text-gold-gradient mb-4">About House of Joshi Swap</h1>
-            <p className="text-amber-100/50 text-lg max-w-2xl mx-auto leading-relaxed">
+            <p className="text-white/50 text-lg max-w-2xl mx-auto leading-relaxed">
               The official multi-chain decentralized exchange and bridge ecosystem for the House of Joshi community — 
               where royal aesthetics meet cutting-edge DeFi infrastructure.
             </p>
@@ -38,14 +38,14 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
             <div className="glass-card rounded-2xl p-6">
               <h2 className="font-royal text-xl font-bold text-gold mb-3">Our Mission</h2>
-              <p className="text-amber-100/50 leading-relaxed text-sm">
+              <p className="text-white/50 leading-relaxed text-sm">
                 To provide the House of Joshi community with a premium, production-ready DeFi platform that delivers 
                 real liquidity, real execution, and real value — with no compromises on security or user experience.
               </p>
             </div>
             <div className="glass-card rounded-2xl p-6">
               <h2 className="font-royal text-xl font-bold text-gold mb-3">Our Vision</h2>
-              <p className="text-amber-100/50 leading-relaxed text-sm">
+              <p className="text-white/50 leading-relaxed text-sm">
                 To become the go-to multi-chain trading hub for HOJ tokens and beyond — building a royal DeFi 
                 ecosystem that expands into NFTs, gaming, AI, and a creator economy that puts community first.
               </p>
@@ -67,8 +67,8 @@ export default function AboutPage() {
                   <div className="w-10 h-10 rounded-lg bg-gold/10 border border-gold/20 flex items-center justify-center mb-3">
                     {p.icon}
                   </div>
-                  <h3 className="font-royal font-semibold text-amber-100/90 mb-2">{p.title}</h3>
-                  <p className="text-xs text-amber-100/45 leading-relaxed">{p.desc}</p>
+                  <h3 className="font-royal font-semibold text-white/90 mb-2">{p.title}</h3>
+                  <p className="text-xs text-white/45 leading-relaxed">{p.desc}</p>
                 </motion.div>
               ))}
             </div>
@@ -77,7 +77,7 @@ export default function AboutPage() {
           {/* Ecosystem */}
           <div className="glass-card rounded-2xl p-8 mb-16">
             <h2 className="font-royal text-2xl font-bold text-gold-gradient mb-6">The Royal Ecosystem</h2>
-            <div className="space-y-4 text-sm text-amber-100/50 leading-relaxed">
+            <div className="space-y-4 text-sm text-white/50 leading-relaxed">
               <p>
                 House of Joshi Swap sits at the heart of a growing multi-chain ecosystem. Our DEX supports native HOJ tokens 
                 — including QUEENJOSHI and KINGJOSHI on Base, BONE and SHIB on Ethereum, and OSCAR on Base — alongside 
@@ -115,17 +115,17 @@ export default function AboutPage() {
                     <div className="flex items-center justify-between mb-1">
                       <div className="flex items-center gap-2">
                         <span className="text-xs text-gold/50 font-royal uppercase tracking-wider">{r.phase}</span>
-                        <h3 className="font-semibold text-amber-100/90 text-sm">{r.title}</h3>
+                        <h3 className="font-semibold text-white/90 text-sm">{r.title}</h3>
                       </div>
                       <span className={`text-xs px-2 py-0.5 rounded-full border ${
                         r.status === "live" ? "bg-green-400/10 border-green-400/30 text-green-400" :
                         r.status === "active" ? "bg-gold/10 border-gold/30 text-gold" :
-                        "bg-amber-100/5 border-amber-100/15 text-amber-100/30"
+                        "bg-amber-100/5 border-amber-100/15 text-white/30"
                       }`}>
                         {r.status === "live" ? "Live" : r.status === "active" ? "In Progress" : "Coming Soon"}
                       </span>
                     </div>
-                    <p className="text-xs text-amber-100/40">{r.desc}</p>
+                    <p className="text-xs text-white/40">{r.desc}</p>
                   </div>
                 </motion.div>
               ))}

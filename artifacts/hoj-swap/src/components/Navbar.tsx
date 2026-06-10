@@ -22,7 +22,7 @@ function NavLink({ href, label }: { href: string; label: string }) {
         className={`text-sm font-medium transition-colors cursor-pointer relative pb-1 ${
           active
             ? "text-gold-gradient nav-active"
-            : "text-amber-100/60 hover:text-amber-100"
+            : "text-white/60 hover:text-white"
         }`}
       >
         {label}
@@ -121,7 +121,7 @@ export default function Navbar() {
               <div className="flex-1 overflow-y-auto p-4 space-y-1">
                 {NAV_LINKS.map((l) => (
                   <Link key={l.href} href={l.href} onClick={() => setMobileOpen(false)}>
-                    <div className="flex items-center justify-between px-4 py-3 rounded-lg hover:bg-gold/5 text-amber-100/70 hover:text-amber-100 transition-colors cursor-pointer group">
+                    <div className="flex items-center justify-between px-4 py-3 rounded-lg hover:bg-gold/5 text-white/70 hover:text-white transition-colors cursor-pointer group">
                       <span className="font-medium">{l.label}</span>
                       <ChevronRight size={16} className="text-gold/30 group-hover:text-gold/60 transition-colors" />
                     </div>
@@ -134,7 +134,7 @@ export default function Navbar() {
                   { href: "/settings", label: "Settings" },
                 ].map((l) => (
                   <Link key={l.href} href={l.href} onClick={() => setMobileOpen(false)}>
-                    <div className="flex items-center justify-between px-4 py-3 rounded-lg hover:bg-gold/5 text-amber-100/50 hover:text-amber-100/80 transition-colors cursor-pointer group">
+                    <div className="flex items-center justify-between px-4 py-3 rounded-lg hover:bg-gold/5 text-white/50 hover:text-white/80 transition-colors cursor-pointer group">
                       <span className="text-sm font-medium">{l.label}</span>
                       <ChevronRight size={14} className="text-gold/20 group-hover:text-gold/50 transition-colors" />
                     </div>

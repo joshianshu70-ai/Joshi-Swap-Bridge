@@ -6,7 +6,7 @@ import { ArrowRight, ExternalLink, Clock, DollarSign, AlertCircle, ChevronDown, 
 import { CHAIN_METADATA } from "@/lib/chains";
 import { BRIDGE_ROUTES, BRIDGE_PROVIDERS } from "@/lib/constants";
 
-const CHAINS = [1, 8453, 109, 25];
+const CHAINS = [1, 8453, 109, 25, 1440];
 
 export default function BridgePage() {
   const { isConnected } = useAccount();
@@ -37,13 +37,13 @@ export default function BridgePage() {
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
           <div className="text-center mb-8">
             <h1 className="font-royal text-3xl font-bold text-gold-gradient mb-2">Cross-Chain Bridge</h1>
-            <p className="text-amber-100/40 text-sm">Move assets across Ethereum, Base, Shibarium and Cronos</p>
+            <p className="text-white/40 text-sm">Move assets across Ethereum, Base, Shibarium and Cronos</p>
           </div>
 
           <div className="glass-card rounded-2xl p-6">
             {/* From Chain */}
             <div className="mb-3">
-              <div className="text-xs text-amber-100/40 mb-2 uppercase tracking-wider font-royal">From Network</div>
+              <div className="text-xs text-white/40 mb-2 uppercase tracking-wider font-royal">From Network</div>
               <div className="relative">
                 <button
                   onClick={() => { setShowFromDropdown((s) => !s); setShowToDropdown(false); }}
@@ -52,8 +52,8 @@ export default function BridgePage() {
                   <div className="flex items-center gap-3">
                     <span className="text-2xl">{CHAIN_METADATA[fromChain]?.icon}</span>
                     <div className="text-left">
-                      <div className="font-semibold text-amber-100/90">{CHAIN_METADATA[fromChain]?.name}</div>
-                      <div className="text-xs text-amber-100/40">Chain ID: {fromChain}</div>
+                      <div className="font-semibold text-white/90">{CHAIN_METADATA[fromChain]?.name}</div>
+                      <div className="text-xs text-white/40">Chain ID: {fromChain}</div>
                     </div>
                   </div>
                   <ChevronDown size={16} className="text-gold/50" />
@@ -67,7 +67,7 @@ export default function BridgePage() {
                         className="w-full flex items-center gap-3 p-3 hover:bg-gold/5 transition-colors text-left"
                       >
                         <span className="text-xl">{CHAIN_METADATA[c]?.icon}</span>
-                        <span className="text-sm font-medium text-amber-100/80">{CHAIN_METADATA[c]?.name}</span>
+                        <span className="text-sm font-medium text-white/80">{CHAIN_METADATA[c]?.name}</span>
                       </button>
                     ))}
                   </div>
@@ -77,14 +77,14 @@ export default function BridgePage() {
 
             {/* Amount */}
             <div className="mb-3">
-              <div className="text-xs text-amber-100/40 mb-2 uppercase tracking-wider font-royal">Amount</div>
+              <div className="text-xs text-white/40 mb-2 uppercase tracking-wider font-royal">Amount</div>
               <div className="token-input p-4">
                 <input
                   type="number"
                   placeholder="0.0"
                   value={amount}
                   onChange={(e) => setAmount(e.target.value)}
-                  className="w-full bg-transparent text-2xl font-bold text-amber-100/90 placeholder-amber-100/20 focus:outline-none"
+                  className="w-full bg-transparent text-2xl font-bold text-white/90 placeholder-amber-100/20 focus:outline-none"
                 />
               </div>
             </div>
@@ -98,7 +98,7 @@ export default function BridgePage() {
 
             {/* To Chain */}
             <div className="mb-6">
-              <div className="text-xs text-amber-100/40 mb-2 uppercase tracking-wider font-royal">To Network</div>
+              <div className="text-xs text-white/40 mb-2 uppercase tracking-wider font-royal">To Network</div>
               <div className="relative">
                 <button
                   onClick={() => { setShowToDropdown((s) => !s); setShowFromDropdown(false); }}
@@ -107,8 +107,8 @@ export default function BridgePage() {
                   <div className="flex items-center gap-3">
                     <span className="text-2xl">{CHAIN_METADATA[toChain]?.icon}</span>
                     <div className="text-left">
-                      <div className="font-semibold text-amber-100/90">{CHAIN_METADATA[toChain]?.name}</div>
-                      <div className="text-xs text-amber-100/40">Chain ID: {toChain}</div>
+                      <div className="font-semibold text-white/90">{CHAIN_METADATA[toChain]?.name}</div>
+                      <div className="text-xs text-white/40">Chain ID: {toChain}</div>
                     </div>
                   </div>
                   <ChevronDown size={16} className="text-gold/50" />
@@ -122,7 +122,7 @@ export default function BridgePage() {
                         className="w-full flex items-center gap-3 p-3 hover:bg-gold/5 transition-colors text-left"
                       >
                         <span className="text-xl">{CHAIN_METADATA[c]?.icon}</span>
-                        <span className="text-sm font-medium text-amber-100/80">{CHAIN_METADATA[c]?.name}</span>
+                        <span className="text-sm font-medium text-white/80">{CHAIN_METADATA[c]?.name}</span>
                       </button>
                     ))}
                   </div>
@@ -138,7 +138,7 @@ export default function BridgePage() {
                 className="bg-black/20 rounded-xl p-4 mb-4 space-y-3"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-xs text-amber-100/40 font-royal uppercase tracking-wider">Bridge Provider</span>
+                  <span className="text-xs text-white/40 font-royal uppercase tracking-wider">Bridge Provider</span>
                   <a
                     href={provider.url}
                     target="_blank"
@@ -150,22 +150,22 @@ export default function BridgePage() {
                   </a>
                 </div>
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1.5 text-xs text-amber-100/40">
+                  <div className="flex items-center gap-1.5 text-xs text-white/40">
                     <Clock size={12} />
                     Estimated Time
                   </div>
-                  <span className="text-xs text-amber-100/70">{provider.estimatedTime}</span>
+                  <span className="text-xs text-white/70">{provider.estimatedTime}</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1.5 text-xs text-amber-100/40">
+                  <div className="flex items-center gap-1.5 text-xs text-white/40">
                     <DollarSign size={12} />
                     Platform Fee
                   </div>
-                  <span className="text-xs text-amber-100/70">1%</span>
+                  <span className="text-xs text-white/70">1%</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-xs text-amber-100/40">Route</span>
-                  <div className="flex items-center gap-1.5 text-xs text-amber-100/70">
+                  <span className="text-xs text-white/40">Route</span>
+                  <div className="flex items-center gap-1.5 text-xs text-white/70">
                     <span>{CHAIN_METADATA[fromChain]?.name}</span>
                     <ArrowRight size={10} className="text-gold/50" />
                     <span>{CHAIN_METADATA[toChain]?.name}</span>
@@ -187,7 +187,7 @@ export default function BridgePage() {
                 Connect Wallet
               </button>
             ) : !route ? (
-              <button disabled className="w-full py-4 rounded-xl font-bold font-royal text-base border border-gold/15 text-amber-100/30 cursor-not-allowed">
+              <button disabled className="w-full py-4 rounded-xl font-bold font-royal text-base border border-gold/15 text-white/30 cursor-not-allowed">
                 No Route Available
               </button>
             ) : (
@@ -202,7 +202,7 @@ export default function BridgePage() {
             )}
           </div>
 
-          <p className="text-center text-xs text-amber-100/25 mt-4">
+          <p className="text-center text-xs text-white/25 mt-4">
             Bridge transactions are executed on-chain via verified providers · 1% platform fee
           </p>
         </motion.div>
@@ -221,16 +221,16 @@ export default function BridgePage() {
               return (
                 <div key={`${r.from}-${r.to}`} className="glass-card rounded-xl p-4 flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <span className="text-sm text-amber-100/70">
+                    <span className="text-sm text-white/70">
                       {CHAIN_METADATA[r.from]?.name}
                     </span>
                     <ArrowRight size={14} className="text-gold/40" />
-                    <span className="text-sm text-amber-100/70">
+                    <span className="text-sm text-white/70">
                       {CHAIN_METADATA[r.to]?.name}
                     </span>
                   </div>
                   <div className="flex items-center gap-3">
-                    <span className="text-xs text-amber-100/35">{p?.estimatedTime}</span>
+                    <span className="text-xs text-white/35">{p?.estimatedTime}</span>
                     <span className="text-xs px-2 py-0.5 rounded-full bg-gold/10 text-gold/60 border border-gold/15">
                       {r.provider.split(" ")[0]}
                     </span>

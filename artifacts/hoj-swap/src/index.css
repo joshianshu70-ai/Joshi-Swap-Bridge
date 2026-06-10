@@ -134,8 +134,8 @@
   }
   body {
     @apply font-sans antialiased bg-background text-foreground;
-    background-color: #080808;
-    color: #e8d5a3;
+    background-color: #060606;
+    color: #f0f0f0;
   }
   html {
     scroll-behavior: smooth;

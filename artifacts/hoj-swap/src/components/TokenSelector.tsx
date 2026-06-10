@@ -61,7 +61,7 @@ export default function TokenSelector({ chainId, selected, onSelect, onClose }: 
               placeholder="Search name, symbol, or paste address"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="w-full bg-black/30 border border-gold/20 rounded-xl pl-9 pr-4 py-2.5 text-sm text-amber-100/90 placeholder-amber-100/30 focus:outline-none focus:border-gold/50 focus:ring-1 focus:ring-gold/20"
+              className="w-full bg-black/30 border border-gold/20 rounded-xl pl-9 pr-4 py-2.5 text-sm text-white/90 placeholder-amber-100/30 focus:outline-none focus:border-gold/50 focus:ring-1 focus:ring-gold/20"
               autoFocus
             />
           </div>
@@ -84,7 +84,7 @@ export default function TokenSelector({ chainId, selected, onSelect, onClose }: 
                 className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition-all ${
                   selected?.address === t.address
                     ? "border-gold/60 bg-gold/10 text-gold"
-                    : "border-gold/15 text-amber-100/60 hover:border-gold/30 hover:text-amber-100/80"
+                    : "border-gold/15 text-white/60 hover:border-gold/30 hover:text-white/80"
                 }`}
               >
                 {t.logoURI && (
@@ -106,7 +106,7 @@ export default function TokenSelector({ chainId, selected, onSelect, onClose }: 
           {tokens.length === 0 ? (
             <div className="flex flex-col items-center justify-center py-12 text-center">
               <div className="text-4xl mb-3">🔍</div>
-              <div className="text-amber-100/40 text-sm">No tokens found</div>
+              <div className="text-white/40 text-sm">No tokens found</div>
               {isAddress && (
                 <div className="mt-2 text-xs text-amber-400/50">
                   You can add custom tokens by their contract address
@@ -141,7 +141,7 @@ export default function TokenSelector({ chainId, selected, onSelect, onClose }: 
                 </div>
                 <div className="flex-1 text-left">
                   <div className="flex items-center gap-2">
-                    <span className="font-semibold text-amber-100/90 text-sm">{token.symbol}</span>
+                    <span className="font-semibold text-white/90 text-sm">{token.symbol}</span>
                     {token.verified && (
                       <CheckCircle size={12} className="text-blue-400" />
                     )}
@@ -149,10 +149,10 @@ export default function TokenSelector({ chainId, selected, onSelect, onClose }: 
                       <span className="text-xs px-1.5 py-0.5 rounded bg-gold/10 text-gold/70">Native</span>
                     )}
                   </div>
-                  <div className="text-xs text-amber-100/40">{token.name}</div>
+                  <div className="text-xs text-white/40">{token.name}</div>
                 </div>
                 {token.address !== NATIVE_TOKEN_ADDRESS && (
-                  <div className="text-xs text-amber-100/20 font-mono hidden sm:block">
+                  <div className="text-xs text-white/20 font-mono hidden sm:block">
                     {token.address.slice(0, 6)}...{token.address.slice(-4)}
                   </div>
                 )}

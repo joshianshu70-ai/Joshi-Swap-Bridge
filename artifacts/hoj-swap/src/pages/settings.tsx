@@ -24,7 +24,7 @@ export default function SettingsPage() {
             </div>
             <div>
               <h1 className="font-royal text-2xl font-bold text-gold-gradient">Settings</h1>
-              <p className="text-xs text-amber-100/40">Customize your trading experience</p>
+              <p className="text-xs text-white/40">Customize your trading experience</p>
             </div>
           </div>
 
@@ -37,8 +37,8 @@ export default function SettingsPage() {
                 {/* Slippage */}
                 <div className="flex items-center justify-between py-3 border-b border-gold/8">
                   <div>
-                    <div className="text-sm font-medium text-amber-100/80">Slippage Tolerance</div>
-                    <div className="text-xs text-amber-100/35 mt-0.5">Max price difference you accept</div>
+                    <div className="text-sm font-medium text-white/80">Slippage Tolerance</div>
+                    <div className="text-xs text-white/35 mt-0.5">Max price difference you accept</div>
                   </div>
                   <div className="flex items-center gap-2">
                     {[0.1, 0.5, 1.0].map((s) => (
@@ -46,7 +46,7 @@ export default function SettingsPage() {
                         key={s}
                         onClick={() => setSlippage(s)}
                         className={`px-2.5 py-1 rounded-lg text-xs font-medium border transition-all ${
-                          slippage === s ? "border-gold/60 bg-gold/10 text-gold" : "border-gold/15 text-amber-100/50 hover:border-gold/30"
+                          slippage === s ? "border-gold/60 bg-gold/10 text-gold" : "border-gold/15 text-white/50 hover:border-gold/30"
                         }`}
                       >
                         {s}%
@@ -58,27 +58,27 @@ export default function SettingsPage() {
                 {/* Deadline */}
                 <div className="flex items-center justify-between py-3 border-b border-gold/8">
                   <div>
-                    <div className="text-sm font-medium text-amber-100/80">Transaction Deadline</div>
-                    <div className="text-xs text-amber-100/35 mt-0.5">Minutes until tx reverts</div>
+                    <div className="text-sm font-medium text-white/80">Transaction Deadline</div>
+                    <div className="text-xs text-white/35 mt-0.5">Minutes until tx reverts</div>
                   </div>
                   <div className="flex items-center gap-2">
                     <input
                       type="number"
                       value={deadline}
                       onChange={(e) => setDeadline(parseInt(e.target.value) || 20)}
-                      className="w-16 text-right bg-black/30 border border-gold/15 rounded-lg px-2 py-1 text-sm text-amber-100/80 focus:outline-none focus:border-gold/40"
+                      className="w-16 text-right bg-black/30 border border-gold/15 rounded-lg px-2 py-1 text-sm text-white/80 focus:outline-none focus:border-gold/40"
                       min="1"
                       max="120"
                     />
-                    <span className="text-xs text-amber-100/40">min</span>
+                    <span className="text-xs text-white/40">min</span>
                   </div>
                 </div>
 
                 {/* Expert Mode */}
                 <div className="flex items-center justify-between py-3">
                   <div>
-                    <div className="text-sm font-medium text-amber-100/80">Expert Mode</div>
-                    <div className="text-xs text-amber-100/35 mt-0.5">Allows high slippage trades</div>
+                    <div className="text-sm font-medium text-white/80">Expert Mode</div>
+                    <div className="text-xs text-white/35 mt-0.5">Allows high slippage trades</div>
                   </div>
                   <button
                     onClick={() => setExpertMode((e) => !e)}
@@ -96,7 +96,7 @@ export default function SettingsPage() {
 
               <div className="space-y-2">
                 <div className="flex items-center justify-between mb-4">
-                  <div className="text-sm font-medium text-amber-100/80">Auto Network Switch</div>
+                  <div className="text-sm font-medium text-white/80">Auto Network Switch</div>
                   <button
                     onClick={() => setAutoSwitch((s) => !s)}
                     className={`relative w-11 h-6 rounded-full transition-colors duration-200 ${autoSwitch ? "bg-gold" : "bg-amber-100/10"}`}
@@ -105,7 +105,7 @@ export default function SettingsPage() {
                   </button>
                 </div>
 
-                <div className="text-xs text-amber-100/35 mb-3">Switch network manually</div>
+                <div className="text-xs text-white/35 mb-3">Switch network manually</div>
                 <div className="grid grid-cols-2 gap-2">
                   {SUPPORTED_CHAINS.map((chain) => (
                     <button
@@ -114,8 +114,8 @@ export default function SettingsPage() {
                       disabled={!isConnected}
                       className={`flex items-center gap-2 p-3 rounded-xl border transition-all text-left ${
                         chainId === chain.id
-                          ? "border-gold/50 bg-gold/10 text-amber-100/90"
-                          : "border-gold/10 text-amber-100/50 hover:border-gold/25 hover:text-amber-100/70 disabled:opacity-40 disabled:cursor-not-allowed"
+                          ? "border-gold/50 bg-gold/10 text-white/90"
+                          : "border-gold/10 text-white/50 hover:border-gold/25 hover:text-white/70 disabled:opacity-40 disabled:cursor-not-allowed"
                       }`}
                     >
                       <span className="text-lg">{CHAIN_METADATA[chain.id]?.icon}</span>
@@ -138,18 +138,18 @@ export default function SettingsPage() {
 
               <div className="space-y-3">
                 <div className="flex items-center justify-between py-2">
-                  <div className="text-sm font-medium text-amber-100/80">Theme</div>
+                  <div className="text-sm font-medium text-white/80">Theme</div>
                   <div className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-black/30 border border-gold/15 text-xs text-gold/60">
                     Dark Mode Always
                   </div>
                 </div>
 
                 <div className="flex items-center justify-between py-2">
-                  <div className="text-sm font-medium text-amber-100/80">Currency</div>
+                  <div className="text-sm font-medium text-white/80">Currency</div>
                   <select
                     value={currency}
                     onChange={(e) => setCurrency(e.target.value)}
-                    className="bg-black/30 border border-gold/15 rounded-lg px-3 py-1.5 text-sm text-amber-100/70 focus:outline-none focus:border-gold/40"
+                    className="bg-black/30 border border-gold/15 rounded-lg px-3 py-1.5 text-sm text-white/70 focus:outline-none focus:border-gold/40"
                   >
                     <option value="USD">USD $</option>
                     <option value="EUR">EUR €</option>
@@ -161,7 +161,7 @@ export default function SettingsPage() {
             </div>
 
             {/* Fee Info */}
-            <div className="p-4 rounded-xl bg-gold/5 border border-gold/15 text-xs text-amber-100/40 leading-relaxed">
+            <div className="p-4 rounded-xl bg-gold/5 border border-gold/15 text-xs text-white/40 leading-relaxed">
               <strong className="text-gold/60">Platform Fee:</strong> 1% is automatically deducted from all swaps and bridges 
               and sent to the HOJ treasury. The fee address can be updated by HOJ admins.
               Current treasury: <code className="text-gold/50">0x6736d2eA9807297F0e56967361B9410854B86a5f</code>

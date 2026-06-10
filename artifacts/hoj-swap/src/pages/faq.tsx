@@ -62,7 +62,7 @@ export default function FAQPage() {
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
           <div className="text-center mb-12">
             <h1 className="font-royal text-4xl font-black text-gold-gradient mb-4">Frequently Asked Questions</h1>
-            <p className="text-amber-100/45">Everything you need to know about House of Joshi Swap</p>
+            <p className="text-white/45">Everything you need to know about House of Joshi Swap</p>
           </div>
 
           <div className="space-y-2">
@@ -78,7 +78,7 @@ export default function FAQPage() {
                   onClick={() => setOpen(open === i ? null : i)}
                   className="w-full flex items-center justify-between p-5 text-left hover:bg-gold/3 transition-colors"
                 >
-                  <span className={`font-medium text-sm pr-4 ${open === i ? "text-gold" : "text-amber-100/80"}`}>
+                  <span className={`font-medium text-sm pr-4 ${open === i ? "text-gold" : "text-white/80"}`}>
                     {faq.q}
                   </span>
                   <ChevronDown
@@ -95,7 +95,7 @@ export default function FAQPage() {
                       transition={{ duration: 0.25 }}
                       className="overflow-hidden"
                     >
-                      <div className="px-5 pb-5 text-sm text-amber-100/50 leading-relaxed border-t border-gold/8 pt-4">
+                      <div className="px-5 pb-5 text-sm text-white/50 leading-relaxed border-t border-gold/8 pt-4">
                         {faq.a}
                       </div>
                     </motion.div>
@@ -107,7 +107,7 @@ export default function FAQPage() {
 
           <div className="mt-12 text-center glass-card rounded-2xl p-8">
             <h2 className="font-royal text-xl text-gold/80 mb-3">Still have questions?</h2>
-            <p className="text-amber-100/40 text-sm mb-5">Join our community for real-time support from the HOJ team and community members.</p>
+            <p className="text-white/40 text-sm mb-5">Join our community for real-time support from the HOJ team and community members.</p>
             <div className="flex items-center justify-center gap-4">
               <a
                 href="https://discord.com/invite/uH9zVeAwDu"

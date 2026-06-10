@@ -46,10 +46,10 @@ export default function HomePage() {
             <h1 className="font-royal text-5xl sm:text-6xl lg:text-7xl font-black mb-6 leading-tight">
               <span className="text-gold-gradient">House of Joshi</span>
               <br />
-              <span className="text-amber-100/80 text-4xl sm:text-5xl lg:text-6xl">Swap</span>
+              <span className="text-white/80 text-4xl sm:text-5xl lg:text-6xl">Swap</span>
             </h1>
 
-            <p className="text-lg sm:text-xl text-amber-100/50 max-w-2xl mx-auto mb-12 leading-relaxed">
+            <p className="text-lg sm:text-xl text-white/50 max-w-2xl mx-auto mb-12 leading-relaxed">
               The official multi-chain decentralized exchange and bridge for the House of Joshi ecosystem.
               Swap tokens and bridge assets across 5 chains with the best routes and lowest fees.
             </p>
@@ -92,7 +92,7 @@ export default function HomePage() {
                 className="text-center"
               >
                 <div className="font-royal text-3xl font-black text-gold-gradient mb-1">{s.value}</div>
-                <div className="text-xs text-amber-100/40 uppercase tracking-wider">{s.label}</div>
+                <div className="text-xs text-white/40 uppercase tracking-wider">{s.label}</div>
               </motion.div>
             ))}
           </div>
@@ -104,7 +104,7 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="font-royal text-3xl font-bold text-gold-gradient mb-3">Royal DeFi Infrastructure</h2>
-            <p className="text-amber-100/40">Built for the House of Joshi community with production-grade security</p>
+            <p className="text-white/40">Built for the House of Joshi community with production-grade security</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {FEATURES.map((f, i) => (
@@ -118,8 +118,8 @@ export default function HomePage() {
                 <div className="w-12 h-12 rounded-xl bg-gold/10 border border-gold/20 flex items-center justify-center mb-4">
                   {f.icon}
                 </div>
-                <h3 className="font-royal text-lg font-semibold text-amber-100/90 mb-2">{f.title}</h3>
-                <p className="text-sm text-amber-100/45 leading-relaxed">{f.desc}</p>
+                <h3 className="font-royal text-lg font-semibold text-white/90 mb-2">{f.title}</h3>
+                <p className="text-sm text-white/45 leading-relaxed">{f.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -131,7 +131,7 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="font-royal text-3xl font-bold text-gold-gradient mb-3">HOJ Token Ecosystem</h2>
-            <p className="text-amber-100/40">Native tokens of the House of Joshi community</p>
+            <p className="text-white/40">Native tokens of the House of Joshi community</p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
             {[
@@ -147,10 +147,10 @@ export default function HomePage() {
                 whileHover={{ scale: 1.02 }}
                 className="glass-card glass-card-hover rounded-xl p-4 text-center"
               >
-                <img src="/joshi-logo.png" alt={t.symbol} className="w-10 h-10 mx-auto mb-3 object-contain opacity-80" />
-                <div className="font-bold text-sm text-amber-100/90">{t.symbol}</div>
+                <div className="w-10 h-10 mx-auto mb-3 rounded-full bg-gold/15 border border-gold/25 flex items-center justify-center text-gold font-bold text-xs">{t.symbol.slice(0, 2)}</div>
+                <div className="font-bold text-sm text-white/90">{t.symbol}</div>
                 <div className="text-xs text-gold/60 mt-1">{t.network}</div>
-                <div className="text-xs text-amber-100/25 font-mono mt-1">{t.address}</div>
+                <div className="text-xs text-white/25 font-mono mt-1">{t.address}</div>
               </motion.div>
             ))}
           </div>
@@ -167,7 +167,7 @@ export default function HomePage() {
             <h2 className="font-royal text-3xl font-bold text-gold-gradient mb-4">
               Join the Royal Ecosystem
             </h2>
-            <p className="text-amber-100/45 mb-8 max-w-xl mx-auto">
+            <p className="text-white/45 mb-8 max-w-xl mx-auto">
               Connect your wallet and start trading with zero compromises. 
               Real liquidity, real execution, real DeFi.
             </p>

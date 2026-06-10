@@ -21,6 +21,7 @@ export const CHAIN_METADATA: Record<number, { name: string; icon: string; color:
   8453: { name: "Base", icon: "🔵", color: "#0052FF", shortName: "BASE" },
   109: { name: "Shibarium", icon: "🐕", color: "#F5821F", shortName: "SHIB" },
   25: { name: "Cronos", icon: "🪙", color: "#002D74", shortName: "CRO" },
+  1440: { name: "XRP Ledger", icon: "✕", color: "#00AAE4", shortName: "XRP" },
 };
 
 export { mainnet, base, cronos };

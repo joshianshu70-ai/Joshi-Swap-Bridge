@@ -40,7 +40,7 @@ export default function TokensPage() {
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
           <div className="text-center mb-10">
             <h1 className="font-royal text-3xl font-bold text-gold-gradient mb-2">Supported Tokens</h1>
-            <p className="text-amber-100/40 text-sm">All tokens supported on House of Joshi Swap</p>
+            <p className="text-white/40 text-sm">All tokens supported on House of Joshi Swap</p>
           </div>
 
           {/* Filters */}
@@ -52,7 +52,7 @@ export default function TokensPage() {
                 className={`px-3 py-1.5 rounded-full text-xs font-medium border transition-all ${
                   filter === c
                     ? "border-gold/60 bg-gold/10 text-gold"
-                    : "border-gold/15 text-amber-100/50 hover:border-gold/30 hover:text-amber-100/80"
+                    : "border-gold/15 text-white/50 hover:border-gold/30 hover:text-white/80"
                 }`}
               >
                 {c === 0 ? "All Chains" : CHAIN_METADATA[c]?.name}
@@ -68,7 +68,7 @@ export default function TokensPage() {
               placeholder="Search tokens by name, symbol, or contract address..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="w-full bg-black/30 border border-gold/20 rounded-xl pl-10 pr-4 py-3 text-sm text-amber-100/90 placeholder-amber-100/30 focus:outline-none focus:border-gold/50"
+              className="w-full bg-black/30 border border-gold/20 rounded-xl pl-10 pr-4 py-3 text-sm text-white/90 placeholder-amber-100/30 focus:outline-none focus:border-gold/50"
             />
           </div>
 
@@ -86,10 +86,10 @@ export default function TokensPage() {
                   { symbol: "SHIB", chain: 1, address: "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE" },
                 ].map((t) => (
                   <div key={t.symbol + t.chain} className="flex items-center gap-2 p-3 rounded-xl bg-gold/5 border border-gold/10 hover:border-gold/25 transition-colors">
-                    <img src="/joshi-logo.png" alt={t.symbol} className="w-7 h-7 rounded-full object-contain opacity-70" />
+                    <div className="w-7 h-7 rounded-full bg-gold/15 border border-gold/20 flex items-center justify-center text-gold font-bold text-xs flex-shrink-0">{t.symbol.slice(0, 2)}</div>
                     <div>
                       <div className="text-xs font-bold text-gold/90">{t.symbol}</div>
-                      <div className="text-xs text-amber-100/35">{CHAIN_METADATA[t.chain]?.name}</div>
+                      <div className="text-xs text-white/35">{CHAIN_METADATA[t.chain]?.name}</div>
                     </div>
                   </div>
                 ))}
@@ -99,7 +99,7 @@ export default function TokensPage() {
 
           {/* Token List */}
           <div className="glass-card rounded-2xl overflow-hidden">
-            <div className="grid grid-cols-12 px-5 py-3 border-b border-gold/10 text-xs text-amber-100/35 font-royal uppercase tracking-wider">
+            <div className="grid grid-cols-12 px-5 py-3 border-b border-gold/10 text-xs text-white/35 font-royal uppercase tracking-wider">
               <div className="col-span-4">Token</div>
               <div className="col-span-2 hidden sm:block">Network</div>
               <div className="col-span-5 hidden md:block">Contract</div>
@@ -107,7 +107,7 @@ export default function TokensPage() {
             </div>
 
             {tokens.length === 0 ? (
-              <div className="text-center py-16 text-amber-100/30 text-sm">No tokens found</div>
+              <div className="text-center py-16 text-white/30 text-sm">No tokens found</div>
             ) : (
               tokens.map((token) => (
                 <div
@@ -131,27 +131,27 @@ export default function TokensPage() {
                     </div>
                     <div>
                       <div className="flex items-center gap-1.5">
-                        <span className="font-semibold text-sm text-amber-100/90">{token.symbol}</span>
+                        <span className="font-semibold text-sm text-white/90">{token.symbol}</span>
                         {token.verified && <CheckCircle size={10} className="text-blue-400" />}
                         {token.isNative && <span className="text-xs text-gold/50">Native</span>}
                       </div>
-                      <div className="text-xs text-amber-100/35">{token.name}</div>
+                      <div className="text-xs text-white/35">{token.name}</div>
                     </div>
                   </div>
 
                   <div className="col-span-2 hidden sm:flex items-center gap-1.5">
                     <span className="text-lg">{CHAIN_METADATA[token.chainId]?.icon}</span>
-                    <span className="text-xs text-amber-100/50">{CHAIN_METADATA[token.chainId]?.shortName}</span>
+                    <span className="text-xs text-white/50">{CHAIN_METADATA[token.chainId]?.shortName}</span>
                   </div>
 
                   <div className="col-span-5 hidden md:flex items-center gap-2">
-                    <span className="font-mono text-xs text-amber-100/35">
+                    <span className="font-mono text-xs text-white/35">
                       {token.isNative ? "Native Asset" : `${token.address.slice(0, 8)}...${token.address.slice(-6)}`}
                     </span>
                     {!token.isNative && (
                       <button
                         onClick={() => copyAddress(token.address)}
-                        className="p-1 rounded text-amber-100/20 hover:text-gold/60 transition-colors"
+                        className="p-1 rounded text-white/20 hover:text-gold/60 transition-colors"
                       >
                         <Copy size={11} />
                       </button>
@@ -164,7 +164,7 @@ export default function TokensPage() {
                         href={getExplorerUrl(token.chainId, token.address)}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="p-1.5 rounded-lg text-amber-100/25 hover:text-gold/60 transition-colors"
+                        className="p-1.5 rounded-lg text-white/25 hover:text-gold/60 transition-colors"
                       >
                         <ExternalLink size={13} />
                       </a>
@@ -175,7 +175,7 @@ export default function TokensPage() {
             )}
           </div>
 
-          <p className="text-center text-xs text-amber-100/25 mt-4">
+          <p className="text-center text-xs text-white/25 mt-4">
             Showing {tokens.length} token{tokens.length !== 1 ? "s" : ""}. Custom token import available in the Swap interface.
           </p>
         </motion.div>

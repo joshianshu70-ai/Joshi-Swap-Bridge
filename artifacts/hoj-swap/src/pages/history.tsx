@@ -21,14 +21,14 @@ export default function HistoryPage() {
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
           <div className="text-center mb-8">
             <h1 className="font-royal text-3xl font-bold text-gold-gradient mb-2">Transaction History</h1>
-            <p className="text-amber-100/40 text-sm">Your on-chain swap and bridge activity</p>
+            <p className="text-white/40 text-sm">Your on-chain swap and bridge activity</p>
           </div>
 
           {!isConnected ? (
             <div className="glass-card rounded-2xl p-12 text-center">
               <Wallet size={48} className="text-gold/30 mx-auto mb-4" />
-              <h2 className="font-royal text-xl text-amber-100/60 mb-2">No wallet connected</h2>
-              <p className="text-amber-100/35 text-sm mb-6">Connect your wallet to view your transaction history</p>
+              <h2 className="font-royal text-xl text-white/60 mb-2">No wallet connected</h2>
+              <p className="text-white/35 text-sm mb-6">Connect your wallet to view your transaction history</p>
               <button onClick={() => open()} className="btn-gold px-8 py-3 rounded-xl font-bold font-royal">
                 Connect Wallet
               </button>
@@ -39,8 +39,8 @@ export default function HistoryPage() {
               <div className="glass-card rounded-2xl p-5 mb-6 flex items-center justify-between">
                 <div>
                   <div className="text-xs text-gold/50 uppercase tracking-wider font-royal mb-1">Your Address</div>
-                  <div className="font-mono text-sm text-amber-100/80">{address?.slice(0, 10)}...{address?.slice(-8)}</div>
-                  <div className="text-xs text-amber-100/35 mt-0.5">{CHAIN_METADATA[chainId]?.name}</div>
+                  <div className="font-mono text-sm text-white/80">{address?.slice(0, 10)}...{address?.slice(-8)}</div>
+                  <div className="text-xs text-white/35 mt-0.5">{CHAIN_METADATA[chainId]?.name}</div>
                 </div>
                 <a
                   href={`${explorerBase}/address/${address}`}
@@ -56,8 +56,8 @@ export default function HistoryPage() {
               {/* Explanation */}
               <div className="glass-card rounded-2xl p-6 text-center">
                 <Clock size={40} className="text-gold/25 mx-auto mb-4" />
-                <h2 className="font-royal text-lg text-amber-100/60 mb-2">Transaction History</h2>
-                <p className="text-amber-100/35 text-sm max-w-md mx-auto leading-relaxed mb-5">
+                <h2 className="font-royal text-lg text-white/60 mb-2">Transaction History</h2>
+                <p className="text-white/35 text-sm max-w-md mx-auto leading-relaxed mb-5">
                   Your full transaction history — including all swaps, bridges, approvals, and transfers — 
                   is available on-chain and can be viewed on the block explorer for your current network.
                 </p>
@@ -90,7 +90,7 @@ export default function HistoryPage() {
                       className="glass-card glass-card-hover rounded-xl p-4 text-center group"
                     >
                       <div className="text-2xl mb-2">{c.icon}</div>
-                      <div className="text-xs font-medium text-amber-100/60 group-hover:text-amber-100/90 transition-colors">{c.name}</div>
+                      <div className="text-xs font-medium text-white/60 group-hover:text-white/90 transition-colors">{c.name}</div>
                     </a>
                   ))}
                 </div>
