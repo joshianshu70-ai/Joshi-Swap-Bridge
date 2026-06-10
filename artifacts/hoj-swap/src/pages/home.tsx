@@ -43,15 +43,6 @@ export default function HomePage() {
               Live on Ethereum · Base · Shibarium · Cronos
             </div>
 
-            <div className="float-animation inline-block mb-8">
-              <img
-                src="/joshi-logo.png"
-                alt="House of Joshi"
-                className="w-24 h-24 mx-auto object-contain"
-                style={{ filter: "drop-shadow(0 0 30px rgba(201, 162, 39, 0.5))" }}
-              />
-            </div>
-
             <h1 className="font-royal text-5xl sm:text-6xl lg:text-7xl font-black mb-6 leading-tight">
               <span className="text-gold-gradient">House of Joshi</span>
               <br />
@@ -173,7 +164,6 @@ export default function HomePage() {
             className="glass-card rounded-2xl p-10 text-center"
             style={{ borderColor: "rgba(201, 162, 39, 0.25)" }}
           >
-            <img src="/joshi-logo.png" alt="HOJ" className="w-16 h-16 mx-auto mb-6 object-contain opacity-80" />
             <h2 className="font-royal text-3xl font-bold text-gold-gradient mb-4">
               Join the Royal Ecosystem
             </h2>
